@@ -2009,7 +2009,9 @@ a {
 }
 
 .experience-card__timeline,
-.experience-card__duration {
+.experience-card__duration,
+.experience-card__type,
+.experience-card__location {
   color: var(--secondary-color);
   font-weight: 600;
   display: flex;
@@ -2848,16 +2850,8 @@ a {
   gap: 0.5rem;
 }
 
-.publication-card__badge.journal {
-  background: var(--primary-color);
-  color: #fff;
-}
-
-.publication-card__badge.conference {
-  background: var(--secondary-color);
-  color: #fff;
-}
-
+.publication-card__badge.journal,
+.publication-card__badge.conference,
 .publication-card__badge.poster {
   background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
   color: #fff;
@@ -2933,6 +2927,11 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 0.7rem;
+}
+
+.publication-card__presentation-type {
+  align-items: center;
+  margin-bottom: 1rem;
 }
 
 .tag {
