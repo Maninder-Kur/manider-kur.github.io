@@ -1547,6 +1547,9 @@ a {
 
 .about .about__container {
   align-items: flex-start;
+  grid-template-columns: minmax(240px, 0.65fr) minmax(0, 1.6fr);
+  max-width: 1400px;
+  width: calc(100% - clamp(2rem, 5vw, 6rem));
 }
 
 .about .about__img-wrapper {
@@ -2335,7 +2338,7 @@ a {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
   gap: 2.5rem;
-  align-items: start;
+  align-items: stretch;
 }
 
 .project-card.featured {
@@ -2350,6 +2353,15 @@ a {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
 }
 
 .project-card.featured {
@@ -2750,6 +2762,15 @@ a {
 /* ===== PUBLICATIONS PAGE ===== */
 .publication-category {
   margin-bottom: 3rem;
+}
+
+.publications > .publication-category,
+.publications > .publication-stats,
+.publications > .research-interests,
+.publications > .page-cta {
+  width: min(calc(100% - 2rem), 1280px);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .publications-list {
@@ -3220,6 +3241,10 @@ a {
 
 /* ===== RESPONSIVE ===== */
 @media screen and (max-width: 968px) {
+  .about .about__container {
+    grid-template-columns: 1fr;
+  }
+
   .home__content {
     grid-template-columns: 1fr;
   }
